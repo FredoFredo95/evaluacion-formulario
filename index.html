@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <main class ="contenedor">
+        
+        <form id="datos">
+            <img src="assets/img/logo.png" alt="Logo" class="logo">
+            <h1 id="titulo">Formulario de Registro</h1>
+
+            <label>Nombre: </label><br>
+            <input type="text" name="nombre" required><br><br>
+            
+            <label>Apellido: </label><br>
+            <input type="text" name="apellido" required><br><br>
+
+            <label>pais: </label><br>
+            <select name="pais" required>
+                <option value="">Seleccione un país</option>
+                <option value="mexico">México</option>
+                <option value="colombia">Colombia</option>
+                <option value="argentina">Argentina</option>
+                <option value="peru">otro</option>
+            </select><br><br>
+
+            <label>Edad: </label><br>
+            <input type="number" name="edad" required><br><br>
+            
+            <label>Correo Electrónico: </label><br>
+            <input type="email" name="correo" required><br><br>
+
+            <label>Género:</label>
+            <div class="genero">
+                <label >
+                    <input type="radio" name="genero" value="masculino"> Masculino
+                </label>
+                <label>
+                <input type="radio" name="genero" value="femenino"> Femenino
+                </label>
+            </div>
+            <br><br>
+
+            <label>Contraseña: </label><br>
+            <input type="password" name="contraseña" required><br><br>
+
+            <label>
+                <input type="checkbox" name="terminos" required>
+                Acepto los términos y condiciones
+            </label><br><br>
+            <button type="submit">Registrar</button>
+        </form>
+    </main>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
